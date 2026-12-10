@@ -1,0 +1,403 @@
+.account-page {
+  min-height: calc(100vh - 72px);
+  padding: 40px 0 60px;
+  background: #fafbfc;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ===== Header ===== */
+.account-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.account-header h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.account-header p {
+  margin: 0;
+  font-size: 15px;
+  color: #64748b;
+}
+
+/* Cart aur My Orders buttons */
+.account-quick-links {
+  display: flex;
+  gap: 12px;
+}
+
+.account-quick-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.account-quick-outline {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+}
+
+.account-quick-outline:hover {
+  color: #7c3aed;
+  border-color: #c4b5fd;
+  background: #faf5ff;
+}
+
+.account-quick-primary {
+  background: #7c3aed;
+  color: #ffffff;
+  border: 1px solid #7c3aed;
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.25);
+}
+
+.account-quick-primary:hover {
+  background: #6d28d9;
+  border-color: #6d28d9;
+  transform: translateY(-1px);
+}
+
+/* ===== Layout ===== */
+.account-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.account-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.account-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+}
+
+.account-card h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.account-section-desc {
+  margin: 0 0 20px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #64748b;
+}
+
+/* ===== Profile card ===== */
+.account-profile {
+  text-align: center;
+}
+
+.account-avatar {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a78bfa, #7c3aed);
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.account-profile h2 {
+  margin-bottom: 8px;
+}
+
+.account-role {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #f3e8ff;
+  color: #7c3aed;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.account-role.is-admin {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.account-info {
+  margin: 0;
+  text-align: left;
+  border-top: 1px solid #f1f5f9;
+}
+
+.account-info > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+.account-info dt {
+  color: #64748b;
+}
+
+.account-info dd {
+  margin: 0;
+  font-weight: 600;
+  color: #0f172a;
+  text-align: right;
+  word-break: break-all;
+}
+
+/* Logout: normal mein neutral, hover par red */
+.account-logout {
+  width: 100%;
+  height: 44px;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.account-logout:hover {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #dc2626;
+}
+
+/* ===== Form fields ===== */
+.account-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+}
+
+.account-danger-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+}
+
+.account-field-full {
+  grid-column: 1 / -1;
+}
+
+.account-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.account-field input {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  font-size: 15px;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.account-field input::placeholder {
+  color: #94a3b8;
+}
+
+.account-field input:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+}
+
+/* Password input ke andar eye button */
+.account-input-wrap {
+  position: relative;
+}
+
+.account-input-wrap input {
+  padding-right: 46px;
+}
+
+.account-eye {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  padding: 4px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Current password wala highlight box */
+.account-verify {
+  padding: 18px;
+  background: #faf5ff;
+  border: 1px dashed #d8b4fe;
+  border-radius: 12px;
+}
+
+.account-verify label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* ===== Buttons ===== */
+.account-save-btn {
+  height: 48px;
+  border: none;
+  border-radius: 10px;
+  background: #7c3aed;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.account-save-btn:hover:not(:disabled) {
+  background: #6d28d9;
+}
+
+.account-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== Messages ===== */
+.account-msg {
+  margin-bottom: 18px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.account-msg.error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.account-msg.success {
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+/* ===== Delete account ===== */
+.account-danger {
+  border-left: 4px solid #dc2626;
+}
+
+.account-danger h2 {
+  color: #b91c1c;
+}
+
+.account-danger-head {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.account-danger-head .account-section-desc {
+  margin-bottom: 0;
+}
+
+.account-danger-icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.account-delete-btn {
+  height: 48px;
+  border: none;
+  border-radius: 10px;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.account-delete-btn:hover:not(:disabled) {
+  background: #b91c1c;
+}
+
+.account-delete-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .account-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .account-form,
+  .account-danger-form {
+    grid-template-columns: 1fr;
+  }
+
+  .account-card {
+    padding: 22px 18px;
+  }
+
+  .account-header h1 {
+    font-size: 24px;
+  }
+
+  .account-quick-links {
+    width: 100%;
+  }
+
+  .account-quick-btn {
+    flex: 1;
+    justify-content: center;
+  }
+}
