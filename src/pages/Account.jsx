@@ -147,9 +147,7 @@ function Account() {
 
     setDeleting(true);
     try {
-      await API.post('/user/delete', {
-        data: { email: delEmail, password: delPassword },
-      });
+      await API.post('/user/delete',  { email: delEmail, password: delPassword });
       navigate('/');
       logout();
     } catch (err) {
