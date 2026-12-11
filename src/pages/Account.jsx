@@ -320,7 +320,7 @@ function Account() {
                   <input
                     id="del-email"
                     type="email"
-                    placeholder="you@example.com"
+                    placeholder="Enter Your Email to Conform"
                     value={delEmail}
                     onChange={(e) => setDelEmail(e.target.value)}
                     required
