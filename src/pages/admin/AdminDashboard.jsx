@@ -85,8 +85,9 @@ function AdminDashboard() {
   };
 
   const handleLogout = () => {
-    navigate('/');
+    
     logout();
+    navigate('/');  
   };
 
   // Stats calculate karo
