@@ -47,7 +47,7 @@ const Hero = () => {
             </p>
 
             <div className="hero-buttons">
-              <Link to="/cart" className="btn btn-primary btn-lg">
+              <Link to="/products" className="btn btn-primary btn-lg">
                 Shop Now →
               </Link>
 

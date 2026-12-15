@@ -1,11 +1,9 @@
-
-import Hero from '../components/Hero.jsx'
-
+import React from 'react'
 
 const Home = () => {
   return (
     <>
-      <Hero></Hero>
+      <h1>Homw</h1>
     </>
   )
 }

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useCart } from '../context/CartContext';
 import { Link, NavLink } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import "../styles/Navbar.css"
@@ -6,6 +7,7 @@ import "../styles/Navbar.css"
 function Navbar() {
   const { user } = useAuth();
   const [menuOpen, setMenuOpen] = useState(false);
+  const { cartCount } = useCart();
 
   const isAdmin = user?.role === 'admin';
 
@@ -93,7 +95,7 @@ function Navbar() {
             <li className="nav-item">
               <NavLink to="/cart" className="nav-cart-btn" onClick={closeMenu}>
                 🛒 Cart
-                <span className="cart-count-badge">0</span>
+                <span className="cart-count-badge">{cartCount}</span>
               </NavLink>
             </li>
 

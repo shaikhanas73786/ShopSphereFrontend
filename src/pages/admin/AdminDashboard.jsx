@@ -103,6 +103,7 @@ function AdminDashboard() {
     { label: 'Registered Users', value: users.length, icon: '👥' },
     { label: 'Total Revenue', value: `₹${totalRevenue.toLocaleString('en-IN')}`, icon: '💰' },
   ];
+  
 
   return (
     <div className="admin-page">

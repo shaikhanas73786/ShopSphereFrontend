@@ -22,7 +22,7 @@ function Login() {
       await login(email, password);
       navigate('/');
     } catch (err) {
-      setError(err.response?.data?.message || 'Failed to login. Please check your email or password.');
+      setError(err.response?.data?.message || 'Internal server Error');
     } finally {
       setLoading(false);
     }
