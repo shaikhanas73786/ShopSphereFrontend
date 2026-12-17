@@ -1,0 +1,368 @@
+.ap-page {
+  min-height: calc(100vh - 72px);
+  padding: 40px 0 60px;
+  background: #fafbfc;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ===== Header ===== */
+.ap-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.ap-header h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.ap-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.ap-header-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ===== Buttons ===== */
+.ap-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ap-btn-primary {
+  background: #7c3aed;
+  color: #ffffff;
+  border: 1px solid #7c3aed;
+}
+
+.ap-btn-primary:hover:not(:disabled) {
+  background: #6d28d9;
+}
+
+.ap-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ap-btn-outline {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+}
+
+.ap-btn-outline:hover {
+  color: #7c3aed;
+  border-color: #c4b5fd;
+}
+
+/* ===== Card ===== */
+.ap-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+}
+
+/* ===== States and messages ===== */
+.ap-state {
+  padding: 48px 20px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px dashed #e2e8f0;
+  border-radius: 16px;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.ap-state p {
+  margin: 0 0 16px;
+}
+
+.ap-error {
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  font-size: 14px;
+}
+
+.ap-error-text {
+  color: #b91c1c;
+}
+
+/* ===== Products table ===== */
+.ap-table-wrap {
+  overflow-x: auto;
+}
+
+.ap-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.ap-table th {
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #64748b;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.ap-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #0f172a;
+  vertical-align: middle;
+}
+
+.ap-table tbody tr:hover {
+  background: #fafaff;
+}
+
+.ap-product-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 240px;
+  font-weight: 600;
+}
+
+.ap-thumb {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  object-fit: contain;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.ap-thumb-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #a78bfa, #7c3aed);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.ap-stock-zero {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.ap-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.ap-edit-btn,
+.ap-delete-btn {
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.ap-edit-btn {
+  background: #f3e8ff;
+  color: #7c3aed;
+  border: 1px solid #e9d5ff;
+}
+
+.ap-edit-btn:hover {
+  background: #ede9fe;
+}
+
+.ap-delete-btn {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+.ap-delete-btn:hover:not(:disabled) {
+  background: #fee2e2;
+}
+
+.ap-delete-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== Form ===== */
+.ap-form {
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.ap-field-full {
+  grid-column: 1 / -1;
+}
+
+.ap-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.ap-field input,
+.ap-field textarea {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 15px;
+  font-family: inherit;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.ap-field input {
+  height: 46px;
+}
+
+.ap-field textarea {
+  resize: vertical;
+}
+
+.ap-field input:focus,
+.ap-field textarea:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+}
+
+.ap-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .ap-form {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .ap-header h1 {
+    font-size: 24px;
+  }
+}
+/* ===== Mobile fixes ===== */
+@media (max-width: 600px) {
+  .ap-page {
+    padding: 24px 0 40px;
+  }
+
+  /* Header: title upar, buttons neeche full width */
+  .ap-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ap-header-actions {
+    width: 100%;
+  }
+
+  .ap-header-actions .ap-btn {
+    flex: 1;
+  }
+
+  .ap-btn {
+    height: 44px;
+  }
+
+  /* Table: Category aur Rating chhupa do, baaki fit ho jayenge */
+  .ap-table {
+    font-size: 13px;
+  }
+
+  .ap-table th:nth-child(2),
+  .ap-table td:nth-child(2),
+  .ap-table th:nth-child(5),
+  .ap-table td:nth-child(5) {
+    display: none;
+  }
+
+  .ap-table th,
+  .ap-table td {
+    padding: 12px 8px;
+  }
+
+  .ap-product-cell {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .ap-product-cell span {
+    white-space: normal;
+    line-height: 1.3;
+  }
+
+  .ap-thumb {
+    width: 36px;
+    height: 36px;
+  }
+
+  /* Edit aur Delete ek ke neeche ek */
+  .ap-actions {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .ap-edit-btn,
+  .ap-delete-btn {
+    justify-content: center;
+  }
+
+  /* Form: input font 16px rakho, taaki iPhone zoom na kare */
+  .ap-field input,
+  .ap-field textarea {
+    font-size: 16px;
+  }
+
+  .ap-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .ap-form-actions .ap-btn {
+    width: 100%;
+  }
+}

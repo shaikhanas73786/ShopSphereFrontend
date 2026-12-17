@@ -22,7 +22,7 @@ function Login() {
       await login(email, password);
       navigate('/');
     } catch (err) {
-      setError(err.response?.data?.message || 'Internal server Error');
+      setError(err.response?.data?.message || 'Backend is not running');
     } finally {
       setLoading(false);
     }

@@ -60,17 +60,13 @@ function Navbar() {
               </NavLink>
             </li>
 
-            <li className="nav-item">
-              <NavLink to="/about" className={linkClass} onClick={closeMenu}>
-                About Us
-              </NavLink>
-            </li>
+            
 
             
-            {user && !isAdmin && (
+            {user &&  (
               <>
                 <li className="nav-item">
-                  <NavLink to="/orders" className={linkClass} onClick={closeMenu}>
+                  <NavLink to="/myorders" className={linkClass} onClick={closeMenu}>
                     My Orders
                   </NavLink>
                 </li>

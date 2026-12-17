@@ -12,9 +12,10 @@ function getOrderTotal(order) {
   return Number(order.totalAmount ?? order.total ?? 0);
 }
 
+
 // Customer ka naam nikalne ka helper
 function getCustomerName(order) {
-  return order.user?.name ?? order.userName ?? '—';
+  return order.user?.name ?? order.user?.email ?? '—';
 }
 
 // Date ko readable format mein dikhao
@@ -36,6 +37,7 @@ function AdminDashboard() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const [updatingId, setUpdatingId] = useState(null);
+  const [product,setProducts] = useState("");
 
   // Page khulte hi users aur orders dono ek saath load karo
   useEffect(() => {
@@ -45,7 +47,9 @@ function AdminDashboard() {
           API.get('/admin/users'),
           API.get('/admin/orders'),
         ]);
-
+        const product = await API.get("/product/getall");
+        setProducts(product.data.response);
+      
         setUsers(usersRes.data.response || []);
 
         // Latest order upar dikhe, isliye createdAt se sort karo
@@ -56,7 +60,7 @@ function AdminDashboard() {
       } catch (err) {
         setError(
           err.response?.data?.message ||
-            'Unable to load dashboard data. Please check if the backend is running.'
+            'Internal Server Error'
         );
       } finally {
         setLoading(false);
@@ -98,7 +102,7 @@ function AdminDashboard() {
   const recentOrders = orders.slice(0, 5);
 
   const stats = [
-    { label: 'Total Products', value: '—', icon: '📦' },
+    { label: 'Total Products', value: product.length, icon: '📦' },
     { label: 'Total Orders', value: orders.length, icon: '🧾' },
     { label: 'Registered Users', value: users.length, icon: '👥' },
     { label: 'Total Revenue', value: `₹${totalRevenue.toLocaleString('en-IN')}`, icon: '💰' },

@@ -254,15 +254,76 @@
 }
 
 @media (max-width: 600px) {
+  .admin-page {
+    padding: 24px 0 40px;
+  }
+
+  .admin-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-header-actions {
+    width: 100%;
+  }
+
+  .admin-header-actions .admin-btn {
+    flex: 1;
+    justify-content: center;
+  }
+
+  /* Stats 2 column mein */
   .admin-stats {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
   }
 
-  .admin-header h1 {
-    font-size: 24px;
+  .admin-stat-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 16px;
   }
 
+  .admin-stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+
+  .admin-stat-value {
+    font-size: 20px;
+  }
+
+  .admin-card {
+    padding: 16px;
+  }
+
+  /* Orders table: Order ID aur Date chhupa do, Customer ka naam poora dikhega */
   .admin-table {
-    min-width: 640px;
+    min-width: 0;
+    font-size: 13px;
+  }
+
+  .admin-table th:nth-child(1),
+  .admin-table td:nth-child(1),
+  .admin-table th:nth-child(3),
+  .admin-table td:nth-child(3) {
+    display: none;
+  }
+
+  .admin-table th,
+  .admin-table td {
+    padding: 10px 8px;
+  }
+
+  .admin-table td:nth-child(2) {
+    white-space: normal;
+    min-width: 90px;
+  }
+
+  .admin-status {
+    height: 32px;
+    font-size: 12px;
   }
 }

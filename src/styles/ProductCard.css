@@ -113,6 +113,16 @@
   color: #f59e0b;
 }
 
+.pc-stock {
+  margin: 2px 0 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #166534;
+}
+
+.pc-stock-out {
+  color: #dc2626;
+}
 .pc-cart-btn {
   height: 36px;
   padding: 0 16px;
