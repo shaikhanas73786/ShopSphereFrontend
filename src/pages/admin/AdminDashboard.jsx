@@ -105,7 +105,7 @@ function AdminDashboard() {
     { label: 'Total Products', value: product.length, icon: '📦' },
     { label: 'Total Orders', value: orders.length, icon: '🧾' },
     { label: 'Registered Users', value: users.length, icon: '👥' },
-    { label: 'Total Revenue', value: `₹${totalRevenue.toLocaleString('en-IN')}`, icon: '💰' },
+    { label: 'Total Revenue', value: `$${totalRevenue.toLocaleString('en-IN')}`, icon: '💰' },
   ];
   
 
@@ -173,7 +173,7 @@ function AdminDashboard() {
                           <td className="admin-order-id">#{order._id.slice(-6)}</td>
                           <td>{getCustomerName(order)}</td>
                           <td>{formatDate(order.createdAt)}</td>
-                          <td>₹{getOrderTotal(order).toLocaleString('en-IN')}</td>
+                          <td>${getOrderTotal(order).toLocaleString('en-IN')}</td>
                           <td>
                             <select
                               className={`admin-status admin-status-${order.status}`}
