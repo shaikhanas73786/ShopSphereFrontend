@@ -12,7 +12,7 @@ import Register from "./pages/Register.jsx";
 import Products from "./pages/Products.jsx";
 import ProductDetails from "./pages/ProductDetails.jsx";
 import Cart from "./pages/Cart.jsx";
-import Checkout from "./pages/CheckOut.jsx";
+import CheckOut from "./pages/Checkout.jsx";
 import Orders from "./pages/Orders.jsx";
 import Account from "./pages/Account.jsx";
 
