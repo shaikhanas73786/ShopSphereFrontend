@@ -12,7 +12,7 @@ import Register from "./pages/Register.jsx";
 import Products from "./pages/Products.jsx";
 import ProductDetails from "./pages/ProductDetails.jsx";
 import Cart from "./pages/Cart.jsx";
-import CheckOut from "./pages/Checkout.jsx";
+import CheckOut from "./pages/CheckOut.jsx";
 import Orders from "./pages/Orders.jsx";
 import Account from "./pages/Account.jsx";
 
@@ -37,7 +37,7 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/cart" element={<Cart />} />
-        <Route path="/checkout" element={<Checkout />} />
+        <Route path="/checkout" element={<CheckOut />} />
         <Route path="/myorders" element={<Orders />} />
         <Route path="/account" element={<Account />} />
         
